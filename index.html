@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explore Wonders - Tourist Blog</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container header-container">
+      <h1>Explore Marinduque</h1>
+      <nav>
+        <ul id="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#destinations">Destinations</a></li>
+          <li><a href="#blog">Blog</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div id="hamburger">&#9776;</div>
+        <div id="theme-toggle">🌙</div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero fade-in-section">
+    <div class="hero-content container">
+      <h2>Discover Amazing Tourist Spots </h2>
+      <p>Get insights, travel tips, and beautiful photos from top destinations.</p>
+      <button onclick="scrollToBlog()">Explore Now</button>
+    </div>
+  </section>
+
+  <!-- Featured Destinations -->
+  <section id="destinations" class="destinations fade-in-section">
+    <div class="container">
+      <h2>Top Destinations in Marinduque</h2>
+      <div class="cards">
+        <div class="card fade-in">
+          <img loading="lazy" src="mogpog.jpg" alt="Mogpog">
+          <h3>Mogpog, Marinduque</h3>
+          <p>The town is at the geographical center of the Philippines, attested by the site of the Luzon Datum of 1911 or Station Balanacan, a stone marker placed at a hill called Mt. Mataas, Barangay Hinanggayon. As the geographical center, it has been the primary geodetic reference station for triangulation in the country.</p>
+        </div>
+        <div class="card fade-in">
+          <img loading="lazy" src="boac.jpg" alt="Boac">
+          <h3>Boac, Marinduque</h3>
+          <p>Boac, a heritage town in its own right, is known as one of the main venues of the annual Moriones Festival and is the location of a number of historical sites in Marinduque including the Boac Cathedral fortress church, Casa Real and the Liwasan ng Kalayaan, Laylay Port, and the Battle of Paye site.</p>
+        </div>
+        <div class="card fade-in">
+          <img loading="lazy" src="gasan.png" alt="Gasan">
+          <h3>Gasan, Marinduque</h3>
+          <p>Gasan is a municipality in Marinduque that's best known for the Tres Reyes Islands. This chain of islands includes three main ones - Gaspar, Melchor and Baltazar. Gaspar Island is the nearest to the coast line of Gasan.</p>
+        </div>
+		<div class="cards">
+        <div class="card fade-in">
+          <img loading="lazy" src="buenavista.jpg" alt="Mogpog">
+          <h3>Buenavista, Marinduque</h3>
+          <p>Buenavista, Marinduque, is primarily known for its scenic "good view" landscapes, as indicated by its Spanish name, and as a quiet destination for eco-tourism featuring verdant hills. It is recognized for the annual Maalindog–Tubaan Festival celebrated every January 17, and for its cultural heritage within the province. </p>
+        </div>
+        <div class="card fade-in">
+          <img loading="lazy" src="poctoy.jpg" alt="Torrijos">
+          <h3>Torrijos, Marinduque</h3>
+          <p>Torrijos, Marinduque, is best known for its scenic Poctoy White Beach, the towering Mt. Malindig (a popular hiking destination), and its participation in the island-wide Moriones Festival during Holy Week. It is also known as a tranquil coastal municipality featuring caves (Bagumbungan Cave) and a peaceful, nature-focused atmosphere.</p>
+        </div>
+        <div class="card fade-in">
+          <img loading="lazy" src="santacruz.jpg" alt="Santa Cruz">
+          <h3>Santa Cruz, Marinduque</h3>
+          <p>Situated on the northern edge of Monterey Bay, Santa Cruz is a popular tourist destination, owing to its beaches, surf culture, and historic landmarks.</p>
+        </div>
+		
+      </div>
+    </div>	
+  </section>
+
+  <!-- Blog Section -->
+  <section id="blog" class="blog fade-in-section">
+    <div class="container">
+      <div class="blog-posts" id="blog-posts"></div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <div class="container">
+      <p>&copy; 2026 Explore Wonders. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <button id="back-to-top">↑</button>
+  
+  
+
+
+  <script src="script.js"></script>
+</body>
+</html>
